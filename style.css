@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #e5e5e5;
+  background: #1a1a1a;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+#page-index header,
+#page2 .formation-detail,
+#page-3 .diplome-section {
+  background: #2a2a2a;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+#page-index .header-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+#page-index .photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+#page-index section h2,
+#page2 h2,
+#page-3 h2 {
+  color: #e5e5e5;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 10px;
+}
+
+#page-index .formation-item,
+#page-index .diplome-item,
+#page-index .experience-item,
+#page-index .competence-item,
+#page-index .projet-item,
+#page-index .cv-item,
+#page2 .etablissement-info,
+#page2 .contenu li,
+#page-3 .diplome-info,
+#page-3 .diplome-document,
+#page-3 .diplome-notes {
+  background: #2a2a2a;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+#page-index .navigation-principale {
+  background: #333;
+  display: flex;
+  border-radius: 8px;
+  margin: 20px auto;
+}
+
+#page-index .navigation-principale ul {
+  list-style: none;
+  width: 100%;
+}
+
+#page-index .navigation-principale a {
+  padding: 15px 20px;
+  color: white;
+  display: inline-block;
+}
+
+#page-index footer,
+#page2 header,
+#page2 footer,
+#page-3 header,
+#page-3 footer {
+  background: #333;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+#page2 header nav a,
+#page2 footer a,
+#page-3 header nav a,
+#page-3 footer a {
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+#page2 main,
+#page-3 main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+#page-3 .image-container img {
+  max-width: 100%;
+  border-radius: 6px;
+  border: 2px solid #e5e5e5;
+}
+
+#page-index main {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+#page-index .resume-anglais,
+#page-index .liens-rapides,
+#page-index .contact-rapide,
+#page-index .sidebar {
+  background: #2a2a2a;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+#page-index .sidebar {
+  max-width: 950px;
+  margin: 0 auto 30px auto;
+  padding: 20px;
+}
+
+#page-index .sidebar h3,
+#page-index .liens-rapides h3,
+#page-index .contact-rapide h3,
+#page-index .resume-anglais h3 {
+  margin-bottom: 10px;
+}
+
+#page-index .sidebar p,
+#page-index .liens-rapides p,
+#page-index .contact-rapide p {
+  margin-bottom: 8px;
+}
+
+#page-index .navigation-principale a:hover,
+#page-index .lien-details:hover,
+#page-index .liens-rapides a:hover,
+#page-index .sidebar a:hover,
+#page-index .cv-bouton:hover {
+  text-decoration: underline;
+}
+
+#page-index .cv-bouton {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+#page-index .projet-item h3,
+#page-index .competence-item h3,
+#page-index .cv-item h3 {
+  margin-bottom: 10px;
+}
+
+#page-index .projet-item p,
+#page-index .competence-item p,
+#page-index .cv-item p {
+  margin-bottom: 8px;
+}
+
+#page-index .liste-competences {
+  padding-left: 20px;
+}
+
+#page-index .liste-competences li {
+  margin-bottom: 8px;
+}
+
+#page2 .contenu ul,
+#page-3 .diplome-info,
+#page-3 .diplome-document,
+#page-3 .diplome-notes {
+  margin-top: 15px;
+}
+
+#page-3 .legende {
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  #page-index .header-container {
+    flex-direction: column;
+  }
+
+  #page-index main,
+  #page-index .sidebar,
+  #page2 main,
+  #page-3 main {
+    padding: 15px;
+  }
+}
